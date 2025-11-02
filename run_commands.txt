@@ -1,0 +1,9 @@
+# RGB quick run
+time python3 impl.py embed --mode rgb --max-iter 2 --search-agents 10 --k 4 \
+  --stego-out artifacts/images/demo_stego_rgb.png \
+  --extracted-out artifacts/images/demo_extracted_rgb.png
+
+# Grayscale quick run
+time python3 impl.py embed --mode grayscale --max-iter 1 --search-agents 10 --k 4 \
+  --stego-out artifacts/images/demo_stego_gray.png \
+  --extracted-out artifacts/images/demo_extracted_gray.png

@@ -1,0 +1,65 @@
+(.venv) [qitiya@ASUS-TUF-F15 cns_proj]$ . .venv/bin/activate && python3 benchmark.py --images coffee rocket chelsea --trials 1 --max-iter 2 --search-agents 10 --k 4
+HHO iteration 0/2
+HHO iteration 1/2
+✓ Saved: artifacts/images/coffee/trial_1/grayscale/cover.png
+✓ Saved: artifacts/images/coffee/trial_1/grayscale/secret.png
+✓ Saved: artifacts/images/coffee/trial_1/grayscale/stego.png
+✓ Saved: artifacts/images/coffee/trial_1/grayscale/extracted.png
+HHO iteration 0/2
+HHO iteration 1/2
+✓ Saved: artifacts/images/coffee/trial_1/rgb/cover.png
+✓ Saved: artifacts/images/coffee/trial_1/rgb/secret.png
+✓ Saved: artifacts/images/coffee/trial_1/rgb/stego.png
+✓ Saved: artifacts/images/coffee/trial_1/rgb/extracted.png
+HHO iteration 0/2
+HHO iteration 1/2
+✓ Saved: artifacts/images/rocket/trial_1/grayscale/cover.png
+✓ Saved: artifacts/images/rocket/trial_1/grayscale/secret.png
+✓ Saved: artifacts/images/rocket/trial_1/grayscale/stego.png
+✓ Saved: artifacts/images/rocket/trial_1/grayscale/extracted.png
+HHO iteration 0/2
+HHO iteration 1/2
+✓ Saved: artifacts/images/rocket/trial_1/rgb/cover.png
+✓ Saved: artifacts/images/rocket/trial_1/rgb/secret.png
+✓ Saved: artifacts/images/rocket/trial_1/rgb/stego.png
+✓ Saved: artifacts/images/rocket/trial_1/rgb/extracted.png
+HHO iteration 0/2
+HHO iteration 1/2
+✓ Saved: artifacts/images/chelsea/trial_1/grayscale/cover.png
+✓ Saved: artifacts/images/chelsea/trial_1/grayscale/secret.png
+✓ Saved: artifacts/images/chelsea/trial_1/grayscale/stego.png
+✓ Saved: artifacts/images/chelsea/trial_1/grayscale/extracted.png
+HHO iteration 0/2
+HHO iteration 1/2
+✓ Saved: artifacts/images/chelsea/trial_1/rgb/cover.png
+✓ Saved: artifacts/images/chelsea/trial_1/rgb/secret.png
+✓ Saved: artifacts/images/chelsea/trial_1/rgb/stego.png
+✓ Saved: artifacts/images/chelsea/trial_1/rgb/extracted.png
+Graphs written to: artifacts/graphs
+CSV: artifacts/reports/benchmark.csv
+JSON summary: artifacts/reports/benchmark_summary.json
+
+(.venv) [qitiya@ASUS-TUF-F15 cns_proj]$ time python3 impl.py embed --mode rgb --max-iter 2 --search-agents 10 --k 4   --stego-out artifacts/images/demo_stego_rgb.png   --extracted-out artifacts/images/demo_extracted_rgb.png
+
+
+=== Embedding ===
+✓ Using default astronaut cover ((512, 512))
+✓ Using random (128, 128) crop from cover at (6, 370)
+  Mode: rgb | k=4 | SearchAgents=10 | MaxIter=2
+  Running HHO optimization for RGB...
+HHO iteration 0/2
+HHO iteration 1/2
+✓ Saved: artifacts/images/cover.png
+✓ Saved: artifacts/images/secret.png
+✓ Saved: artifacts/images/demo_stego_rgb.png
+✓ Saved: artifacts/images/demo_extracted_rgb.png
+  Verification: extracted == original? True
+✓ Saved metadata: artifacts/metadata/stego_meta.json
+✓ Embedding complete: artifacts/images/demo_stego_rgb.png
+
+real    0m23.767s
+user    0m25.884s
+sys     0m0.338s
+
+
+Artifacts.zip has all of the images mentioned

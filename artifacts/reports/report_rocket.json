@@ -1,0 +1,117 @@
+{
+  "config": {
+    "cover_path": null,
+    "cover_size": 512,
+    "secret_color_path": null,
+    "secret_gray_path": null,
+    "secret_size": 128,
+    "k": 4,
+    "search_agents": 10,
+    "max_iter": 2,
+    "trials": 1,
+    "seed": 42
+  },
+  "trials": [
+    {
+      "trial": 1,
+      "grayscale": {
+        "metrics": {
+          "psnr": 46.07177290570527,
+          "ssim": 0.9799000646090155,
+          "mse": 1.6065826416015625,
+          "payload_bits": 131072,
+          "payload_bpp": 0.5,
+          "exact_match": true,
+          "pixel_accuracy": 1.0,
+          "bit_accuracy": 1.0,
+          "embed_time_sec": 52.5259530544281,
+          "extract_time_sec": 1.1639604568481445,
+          "total_time_sec": 53.689913511276245,
+          "deltaE_mean": null,
+          "deltaE_max": null,
+          "deltaE_p95": null
+        },
+        "artifacts": {
+          "cover_shape": [
+            512,
+            512
+          ],
+          "secret_shape": [
+            128,
+            128
+          ],
+          "stego_shape": [
+            512,
+            512
+          ],
+          "ev_len": 16
+        }
+      },
+      "rgb": {
+        "metrics": {
+          "psnr": 47.13714781222593,
+          "ssim": 0.9849918404883827,
+          "mse": 1.2570877075195312,
+          "payload_bits": 393216,
+          "payload_bpp": 1.5,
+          "exact_match": true,
+          "pixel_accuracy": 1.0,
+          "bit_accuracy": 1.0,
+          "embed_time_sec": 131.40455627441406,
+          "extract_time_sec": 9.094741344451904,
+          "total_time_sec": 140.49929761886597,
+          "deltaE_mean": 1.1204802041352087,
+          "deltaE_max": 4.94753505274339,
+          "deltaE_p95": 3.0367848479270605
+        },
+        "artifacts": {
+          "cover_shape": [
+            512,
+            512,
+            3
+          ],
+          "secret_shape": [
+            128,
+            128,
+            3
+          ],
+          "stego_shape": [
+            512,
+            512,
+            3
+          ],
+          "ev_len": 16
+        }
+      }
+    }
+  ],
+  "summary": {
+    "grayscale": {
+      "psnr_avg": 46.07177290570527,
+      "ssim_avg": 0.9799000646090155,
+      "mse_avg": 1.6065826416015625,
+      "payload_bpp_avg": 0.5,
+      "exact_match_rate": 1.0,
+      "pixel_accuracy_avg": 1.0,
+      "bit_accuracy_avg": 1.0,
+      "embed_time_sec_avg": 52.5259530544281,
+      "extract_time_sec_avg": 1.1639604568481445,
+      "total_time_sec_avg": 53.689913511276245
+    },
+    "rgb": {
+      "psnr_avg": 47.13714781222593,
+      "ssim_avg": 0.9849918404883827,
+      "mse_avg": 1.2570877075195312,
+      "payload_bpp_avg": 1.5,
+      "exact_match_rate": 1.0,
+      "pixel_accuracy_avg": 1.0,
+      "bit_accuracy_avg": 1.0,
+      "deltaE_mean_avg": 1.1204802041352087,
+      "deltaE_max_avg": 4.94753505274339,
+      "deltaE_p95_avg": 3.0367848479270605,
+      "embed_time_sec_avg": 131.40455627441406,
+      "extract_time_sec_avg": 9.094741344451904,
+      "total_time_sec_avg": 140.49929761886597
+    }
+  }
+}
